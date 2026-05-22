@@ -1,6 +1,6 @@
-// adiciona bolinhas
 const btnSoma = document.getElementById("addMais");
-l
+let total = 0;
+let valor = "";
 // acao de clique
 btnSoma.addEventListener("click", () => {
     total++;
@@ -8,12 +8,12 @@ btnSoma.addEventListener("click", () => {
     document.getElementById("nConta").innerText = valor;
 });
 
-// adiciona bolinhas
 const btnDiminui = document.getElementById("addMenos");
 // acao de clique
 btnDiminui.addEventListener("click", () => {
-    total--;
+    
     if (valor>0){
+        total--;
         valor = total;
     }
     document.getElementById("nConta").innerText = valor;

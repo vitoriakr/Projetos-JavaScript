@@ -3,10 +3,10 @@ const btnLigada = document.getElementById("addLig");
 const imgLamp= document.getElementById('lampada');
 
 btnLigada.addEventListener("click", () => {
-    imgLamp.classList.add('on');
-
+    imgLamp.src="lamp_lig.png"
     let corpo = document.querySelector("body");
     //add classe dark no elemento
+    corpo.classList.remove("dark") ;
     corpo.classList.add("white") ;
 });
 
@@ -14,10 +14,10 @@ btnLigada.addEventListener("click", () => {
 const btnDesligada = document.getElementById("addDeslig");
 // acao de clique
 btnDesligada.addEventListener("click", () => {
-    imgLamp.classList.remove('on');
-
+    imgLamp.src="lamp_Deslig.png"
     let corpo = document.querySelector("body");
     //add classe dark no elemento
+    corpo.classList.remove("white") ;
     corpo.classList.add("dark") ;
 });
 

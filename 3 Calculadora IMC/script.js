@@ -24,10 +24,18 @@ escreve.addEventListener("click", () =>{
         classificacao = "De 25 a 29.9, sobrepeso!";
         
         elemento.style.backgroundColor  = "darkorange";
-    }else {
-        classificacao = "Maior de 30, obesidade!";
+    }else if (imc >= 30.0 && imc <= 34.9){
+        classificacao = "De 30 a 34.9, obesidade grau I";
 
         elemento.style.backgroundColor  = "red";
+    }else if (imc >= 35.0 && imc <= 39.9){
+        classificacao = "De 35 a 39.9, obesidade grau II";
+
+        elemento.style.backgroundColor  = "IndianRed";
+    }else{
+        classificacao = "Maior de 40, obesidade grau III";
+
+        elemento.style.backgroundColor  = "Crimson";
     }
     document.getElementById("classificacao_pessoas").innerHTML = classificacao;
 });

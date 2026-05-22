@@ -8,9 +8,6 @@ body {
     align-items: center;
     justify-content: center;
 }
-#lampada.on{
-    background-image: url('lamp_lig.png');
-}
 .dark{
     background-color:rgb(69, 65, 65);
 
@@ -23,7 +20,15 @@ body {
 
 }
 .whotw button{
-    background-color: rgb(216, 169, 228);
+    background-color: rgb(208, 196, 211);
+    padding: 12px 20px;
+    font-size: 1rem;
+}
+button{
+    background-color: rgb(158, 170, 181);
+    padding: 12px 20px;
+    font-size: 1rem;
+    margin-left: 10px;
 }
 
 

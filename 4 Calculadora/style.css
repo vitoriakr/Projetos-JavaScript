@@ -1,0 +1,94 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.calculadora {
+    background: #2b2b2b;
+    border-radius: 28px;
+    padding: 28px 24px 24px;
+    display: grid;
+    grid-template-columns: repeat(4, 68px);
+    gap: 10px;
+}
+
+.display {
+    grid-column: span 4;
+    background: #b8d4e8;
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-align: right;
+    margin-bottom: 6px;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+}
+
+#valorAntes {
+    font-family: 'Share Tech Mono', monospace;
+    color: #5a7a8a;
+    font-size: 0.9rem;
+    min-height: 18px;
+}
+
+#valorDepois {
+    font-family: 'Share Tech Mono', monospace;
+    color: #1a3040;
+    font-size: 2rem;
+    min-height: 36px;
+    word-break: break-all;
+}
+
+button {
+    height: 68px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1.4rem;
+    font-weight: 900;
+}
+
+.numero {
+    background: #555;
+    color: #e8e8e8;
+    box-shadow: 0 5px 0 #333;
+}
+.numero:hover { background: #626262; }
+
+.operador {
+    background: #0e0a85;
+    color: #e8e8e8;
+    box-shadow: 0 5px 0 #17085c;
+}
+.operador:hover { background: #3528aa; }
+
+
+/* col-2 = faz o 0 e C ficarem maio, ocupando 2 espaços*/
+.col-2 { grid-column: span 2; }
+
+.btn-limpar {
+    background: #cc2222 ;
+    color: #fff ;
+    box-shadow: 0 5px 0 #881010 ;
+    font-size: 1.5rem ;
+}
+.btn-limpar:hover { background: #e03030 ; }
+
+.btn-back {
+    background: #555 ;
+    color: #e8e8e8 ;
+    font-size: 1.5rem ;
+    box-shadow: 0 5px 0 #333 ;
+}
+.btn-back:hover { background: #626262 ; }
+
+.btn-igual {
+    background: #e8a020 ;
+    color: #fff ;
+    box-shadow: 0 5px 0 #a06a00 ;
+}
+.btn-igual:hover { background: #f0b030 ; }
